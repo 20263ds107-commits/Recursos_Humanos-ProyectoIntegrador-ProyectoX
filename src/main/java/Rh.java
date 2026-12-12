@@ -103,6 +103,7 @@ public class Rh {
             } while (optionMenu != 0);
 
         }
+        entrada.close();
 
     }
 
