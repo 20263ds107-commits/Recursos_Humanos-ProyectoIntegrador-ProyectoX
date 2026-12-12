@@ -1,3 +1,12 @@
+/*
+    Fecha de culminacion del proyecto: 11/12/2026
+    Desrrolladores:
+    Ruben Morales Villa
+    Aaron Lopez Briones
+    Fernando Gael Bernal Baron
+    Jorge Arturo Solorzano Molina
+    Luis Fernando Guizar Cortez
+*/
 import java.util.Scanner;
 
 
